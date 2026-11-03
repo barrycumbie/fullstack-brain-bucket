@@ -1,5 +1,5 @@
 # my generic web app framework 
-> [dev project] <del>charlie</del> golf. 
+> [dev project] <del>charlie</del> golf...
 
 # deployments
 
